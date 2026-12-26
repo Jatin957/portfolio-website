@@ -1,0 +1,139 @@
+/* Colours: change --main to change the look of the whole site. */
+:root {
+  color-scheme: light dark;
+  --main: #ff6f4e;
+  --deep: #2b1030;
+  --bg: #ffffff;
+  --tint: #ffefea;
+  --ink: #2b1030;
+  --soft: #6d5570;
+  --line: #ecd5d0;
+}
+/* Used when the visitor's device is in dark mode. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1b0a1f;
+    --tint: #28122d;
+    --ink: #fbeee9;
+    --soft: #c9b0c4;
+    --line: #4a2b4f;
+  }
+}
+
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 60px; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 Onest, "Segoe UI", system-ui, sans-serif; }
+h1, h2, h3, p, ul, dl, dd { margin: 0; }
+h1, h2, h3, dt, .name, .mail { font-family: Gabarito, "Segoe UI", system-ui, sans-serif; line-height: 1.08; text-wrap: balance; }
+h1 { font-size: clamp(38px, 5vw, 68px); font-weight: 800; letter-spacing: -.02em; }
+h2 { font-size: clamp(32px, 4vw, 48px); font-weight: 800; letter-spacing: -.01em; }
+h3 { font-size: 25px; font-weight: 700; }
+p, li { max-width: 62ch; }
+a { color: inherit; text-underline-offset: 4px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 12px; top: 12px; z-index: 9; background: #fff; color: #2b1030; padding: 12px; }
+
+/* Every section is a full-width band; its content stops at 1200px. */
+.band, .bar { padding-inline: max(20px, calc((100% - 1200px) / 2)); }
+.band { padding-block: clamp(52px, 7vw, 100px); }
+.tint { background: var(--tint); }
+
+/* Menu */
+.bar { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; column-gap: 26px; align-items: center; background: var(--main); color: var(--deep); }
+.bar a { padding: 11px 0; font-weight: 600; text-decoration: none; }
+.bar a:hover { text-decoration: underline; text-decoration-thickness: 3px; }
+.bar .name { margin-right: auto; font-size: 21px; font-weight: 800; }
+
+/* Intro */
+.hero { background: var(--main); color: var(--deep); display: grid; gap: 40px; align-items: center; padding-block: 28px 56px; }
+.me { display: block; width: clamp(120px, 11vw, 150px); height: auto; margin: 0 0 14px -10px; }
+.lead { margin-top: 22px; font-size: 19px; max-width: 44ch; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.button { padding: 12px 24px; border: 2px solid var(--deep); border-radius: 8px; background: var(--deep); color: #fff; font-weight: 700; text-decoration: none; }
+.button.plain { background: none; color: var(--deep); }
+.button:hover { background: #fff; color: var(--deep); }
+
+/* The layers picture. Each layer lifts when you point at it. */
+.layers { display: block; width: min(100%, 440px); margin: auto; }
+.layer { --top: #5a2a5e; --left: #2b1030; --right: #1b0820; }
+.layer.light { --top: #ffffff; --left: #ffe1d8; --right: #f2b9a8; }
+.layer g { transition: transform .25s ease-out; }
+.layer:hover > g, .layer:focus-visible > g { transform: translateY(-14px); }
+.layers text { fill: #fff; font: 700 27px Gabarito, "Segoe UI", sans-serif; }
+.layers .light text, .layers .spark text { fill: #2b1030; }
+
+/* Working on now */
+.now { background: var(--deep); color: #fff; padding-block: 32px; display: grid; gap: 20px; }
+.now h2 { font-size: 28px; }
+.now strong { display: block; font-size: 20px; color: #ff9c84; }
+
+/* Projects */
+.kind { color: var(--soft); font-size: 15px; }
+.feature { display: grid; margin-top: 36px; border-radius: 16px; overflow: hidden; background: #2b1030; color: #fff; }
+.feature svg { display: block; width: 100%; height: 100%; min-height: 260px; }
+.feature > div { padding: clamp(24px, 4vw, 52px); align-self: center; }
+.feature .kind { color: #ffc2b1; }
+.feature h3 { margin: 8px 0 14px; font-size: clamp(44px, 6vw, 76px); font-weight: 800; }
+.feature p { font-size: 19px; }
+.feature .kind { font-size: 15px; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; padding: 0; list-style: none; }
+.tags li { padding: 3px 11px; border: 1px solid currentColor; border-radius: 6px; font-size: 14px; }
+.three, .two { display: grid; gap: 36px; margin-top: 44px; }
+.three > * { padding-top: 18px; border-top: 3px solid var(--main); }
+.three h3 { margin: 6px 0 10px; }
+
+/* Experience */
+.timeline { position: relative; margin-top: 36px; }
+.years { display: grid; grid-template-columns: repeat(3, 1fr); color: var(--soft); font-weight: 600; }
+.years span { padding-left: 8px; border-left: 1px solid var(--soft); }
+.row { padding-block: 7px; background: linear-gradient(var(--line), var(--line)) 0 0/1px 100% no-repeat, linear-gradient(var(--line), var(--line)) 33.4%/1px 100% no-repeat, linear-gradient(var(--line), var(--line)) 66.7%/1px 100% no-repeat; }
+.row b, .row i { display: block; margin-left: calc(var(--from) / 36 * 100%); }
+.row i { width: calc(var(--months) / 36 * 100%); height: 20px; border-radius: 4px; background: var(--ink); }
+.row.own i { background: var(--main); }
+/* A bar at the right edge: its label ends at the edge too. */
+.row.end b { margin-left: 0; text-align: right; }
+.two .kind { margin-top: 8px; }
+.two ul { margin-top: 16px; padding-left: 20px; }
+.two li + li { margin-top: 8px; }
+.two li::marker { color: var(--main); }
+
+/* Skills */
+dt { font-size: 25px; font-weight: 700; margin-bottom: 8px; }
+
+/* Education and certifications */
+.learn { display: grid; gap: 52px; }
+.learn h3 { margin: 32px 0 6px; }
+.lines { margin-top: 24px; padding: 0; list-style: none; }
+.lines li { padding: 13px 0; border-top: 1px solid var(--line); color: var(--soft); line-height: 1.45; }
+.lines strong { display: block; color: var(--ink); }
+
+/* Contact */
+.contact { background: var(--main); color: var(--deep); }
+.contact h2 { font-size: clamp(38px, 6vw, 76px); }
+.mail { display: inline-block; margin-top: 24px; font-size: clamp(24px, 4vw, 44px); font-weight: 700; }
+.links { display: flex; flex-wrap: wrap; column-gap: 28px; margin-top: 24px; }
+.links a { padding: 10px 0; font-weight: 600; }
+
+/* Phone: name on its own line, menu below it. */
+@media (max-width: 599px) {
+  .bar { column-gap: 0; justify-content: space-between; font-size: 16px; }
+  .bar .name { width: 100%; padding-bottom: 0; }
+  html { scroll-padding-top: 96px; }
+}
+/* Laptop and tablet: put things side by side. */
+@media (min-width: 720px) {
+  .hero { grid-template-columns: 1.2fr 1fr; }
+  .now { grid-template-columns: repeat(3, 1fr); gap: 36px; }
+  .feature { grid-template-columns: 1fr 1fr; }
+  .two { grid-template-columns: 1fr 1fr; gap: 56px; }
+  .three { grid-template-columns: repeat(3, 1fr); }
+}
+@media (min-width: 960px) {
+  .learn { grid-template-columns: 1fr 2fr; gap: 64px; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; column-gap: 36px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .layer g { transition: none; }
+}
