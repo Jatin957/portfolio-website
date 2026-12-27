@@ -9,6 +9,7 @@ Delete a line if you do not want it on the website.
 - City or country: India
 - Email or link for contact (this will be public): jatinc957@gmail.com
 - GitHub or LinkedIn link: https://github.com/jatin957 and https://linkedin.com/in/jatin957
+- Resume (public, no phone number): Jatin-Chauhan-Resume.pdf, made from resume.html
 - Languages: Hindi (fluent), English (fluent)
 
 ## Working on now

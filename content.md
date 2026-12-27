@@ -113,3 +113,4 @@ Have a project? Email me.
 - **Email:** [jatinc957@gmail.com](mailto:jatinc957@gmail.com)
 - **GitHub:** [github.com/jatin957](https://github.com/jatin957)
 - **LinkedIn:** [linkedin.com/in/jatin957](https://linkedin.com/in/jatin957)
+- **Resume:** [My resume (PDF)](Jatin-Chauhan-Resume.pdf)
