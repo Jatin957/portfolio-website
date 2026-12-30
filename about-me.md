@@ -29,7 +29,7 @@ Client work is private. Keep project details short. Do not add features, plans o
 
 ### Project 1
 - Name: EMISURE
-- Status: Current client project, in planning, started December 2026
+- Status: Current client project, in development, started December 2026
 - About: A software platform for small shops. I wrote the product and technical documentation.
 
 ### Project 2
@@ -53,7 +53,7 @@ Client work is private. Keep project details short. Do not add features, plans o
 
 ### Freelance Developer, EMISURE (client project)
 - When and where: December 2026 to now
-- I am working on a client project, now in the planning stage.
+- I am working on a client project, now in the development phase.
 - I wrote the product and technical documentation.
 
 ### Independent Full Stack Developer, EMBER (my own project)

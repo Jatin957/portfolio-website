@@ -6,7 +6,7 @@ I am a freelance full stack developer in India. I work with SQL Server, React, A
 
 # Working on now
 
-- **EMISURE:** A client project. It is in the planning stage.
+- **EMISURE:** A client project. It is in the development phase.
 - **Data analysis:** Freelance data analyst work.
 
 # Skills
@@ -56,7 +56,7 @@ A responsive portfolio site. It reached a Lighthouse performance score of 95+.
 
 December 2026 to now
 
-- I am working on a client project, now in the planning stage.
+- I am working on a client project, now in the development phase.
 - I wrote the product and technical documentation.
 
 ## Independent Full Stack Developer, EMBER (my own project)
